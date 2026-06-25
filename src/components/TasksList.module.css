@@ -1,0 +1,60 @@
+.track {
+  background: orange;
+  color: black;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+
+  margin-bottom: 20px;
+  padding: 23px 70px 23px 15px;
+  border: 5px solid black;
+}
+.track:active {
+  cursor: pointer;
+  border: 5px solid blue;
+}
+
+.input {
+  padding: 5px;
+  border-color: transparent;
+}
+
+.buttonAdd {
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  border-radius: 0px;
+  border-color: transparent;
+  background: orange;
+  cursor: pointer;
+}
+
+.button {
+  border-radius: 5px;
+  font-size: 20px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.b {
+  margin: 15px 10px 15px 0px;
+}
+
+.checkbox {
+  cursor: pointer;
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid black;
+  border-radius: 0.25rem;
+  background-color: #fff;
+  cursor: pointer;
+  transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
+  margin: 0;
+}
+.checkbox:checked {
+  background-color: green;
+  border-color: green;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
